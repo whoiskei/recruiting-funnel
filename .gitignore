@@ -1,0 +1,7 @@
+__pycache__/
+.DS_Store
+report.html
+
+# Keep real candidate data out of the repo.
+*.csv
+!sample/candidates.csv

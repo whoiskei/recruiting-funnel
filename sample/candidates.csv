@@ -1,0 +1,401 @@
+candidate_id,role,team,country,source,applied_on,screen_on,interview_on,offer_on,hired_on,status,closed_on
+C0001,Account Executive,Sales,Singapore,Job board,2026-03-02,,,,,rejected,2026-03-05
+C0002,Senior Solutions Architect,Solutions Engineering,India,Careers page,2026-03-03,,,,,rejected,2026-03-17
+C0003,Solutions Engineer,Solutions Engineering,Australia,Careers page,2026-03-03,,,,,rejected,2026-03-06
+C0004,Demand Generation Specialist,Marketing,Singapore,Job board,2026-03-03,,,,,rejected,2026-03-06
+C0005,Technical Support Specialist,Customer Success,Singapore,LinkedIn outreach,2026-03-04,2026-03-09,2026-03-18,,,rejected,2026-04-07
+C0006,Enterprise Account Manager,Sales,India,Careers page,2026-03-04,,,,,rejected,2026-03-11
+C0007,Customer Success Manager,Customer Success,Australia,Referral,2026-03-04,2026-03-10,,,,rejected,2026-03-23
+C0008,Business Development Representative,Sales,India,Careers page,2026-03-05,,,,,withdrew,2026-03-13
+C0009,Account Executive,Sales,Australia,Agency,2026-03-06,2026-03-13,,,,withdrew,2026-03-18
+C0010,Senior Solutions Architect,Solutions Engineering,Singapore,LinkedIn outreach,2026-03-09,2026-03-13,2026-03-27,2026-04-23,,declined,2026-04-28
+C0011,Technical Support Specialist,Customer Success,Singapore,LinkedIn outreach,2026-03-09,,,,,withdrew,2026-03-12
+C0012,Enterprise Account Manager,Sales,Singapore,LinkedIn outreach,2026-03-10,,,,,rejected,2026-03-19
+C0013,Senior Solutions Architect,Solutions Engineering,Japan,Careers page,2026-03-10,,,,,rejected,2026-03-13
+C0014,Solutions Engineer,Solutions Engineering,India,LinkedIn outreach,2026-03-10,2026-03-16,,,,rejected,2026-04-09
+C0015,Business Development Representative,Sales,Singapore,Job board,2026-03-10,2026-03-17,2026-03-25,2026-04-13,,declined,2026-05-13
+C0016,Senior Solutions Architect,Solutions Engineering,Singapore,Agency,2026-03-11,,,,,rejected,2026-03-17
+C0017,Account Executive,Sales,India,Job board,2026-03-13,,,,,rejected,2026-03-20
+C0018,Solutions Engineer,Solutions Engineering,Singapore,Job board,2026-03-16,,,,,rejected,2026-04-07
+C0019,Account Executive,Sales,Australia,Job board,2026-03-16,2026-03-23,,,,rejected,2026-03-30
+C0020,Account Executive,Sales,Australia,LinkedIn outreach,2026-03-16,,,,,rejected,2026-03-24
+C0021,Customer Success Manager,Customer Success,Australia,Agency,2026-03-16,2026-03-18,,,,withdrew,2026-03-26
+C0022,Senior Solutions Architect,Solutions Engineering,Singapore,Referral,2026-03-16,,,,,rejected,2026-03-24
+C0023,Enterprise Account Manager,Sales,Singapore,Careers page,2026-03-16,2026-03-24,2026-04-15,2026-05-11,2026-05-14,hired,2026-05-14
+C0024,Solutions Engineer,Solutions Engineering,India,Referral,2026-03-16,2026-03-31,,,,rejected,2026-04-06
+C0025,Enterprise Account Manager,Sales,Singapore,Careers page,2026-03-16,2026-03-18,,,,withdrew,2026-03-31
+C0026,Solutions Engineer,Solutions Engineering,Japan,LinkedIn outreach,2026-03-18,2026-03-26,2026-04-03,2026-04-22,2026-05-01,hired,2026-05-01
+C0027,Demand Generation Specialist,Marketing,India,Job board,2026-03-18,,,,,rejected,2026-03-30
+C0028,Business Development Representative,Sales,Singapore,Careers page,2026-03-19,,,,,rejected,2026-03-24
+C0029,Account Executive,Sales,Singapore,LinkedIn outreach,2026-03-19,2026-03-24,,,,rejected,2026-04-13
+C0030,Field Marketing Manager,Marketing,Singapore,Job board,2026-03-19,,,,,rejected,2026-03-24
+C0031,Customer Success Manager,Customer Success,Singapore,Careers page,2026-03-19,,,,,rejected,2026-03-27
+C0032,Customer Success Manager,Customer Success,Japan,LinkedIn outreach,2026-03-19,2026-03-26,2026-04-02,,,rejected,2026-04-17
+C0033,Solutions Engineer,Solutions Engineering,Australia,Careers page,2026-03-20,,,,,rejected,2026-03-25
+C0034,Customer Success Manager,Customer Success,Singapore,LinkedIn outreach,2026-03-20,,,,,rejected,2026-03-26
+C0035,Customer Success Manager,Customer Success,Singapore,Job board,2026-03-20,,,,,rejected,2026-03-25
+C0036,Solutions Engineer,Solutions Engineering,Japan,LinkedIn outreach,2026-03-23,,,,,rejected,2026-03-30
+C0037,Field Marketing Manager,Marketing,Australia,Careers page,2026-03-25,2026-03-31,2026-04-13,,,rejected,2026-04-30
+C0038,Account Executive,Sales,Singapore,Careers page,2026-03-25,2026-03-30,,,,rejected,2026-04-14
+C0039,Solutions Engineer,Solutions Engineering,Japan,Job board,2026-03-26,,,,,rejected,2026-04-02
+C0040,Enterprise Account Manager,Sales,Singapore,LinkedIn outreach,2026-03-26,2026-03-31,,,,rejected,2026-04-07
+C0041,Business Development Representative,Sales,India,Job board,2026-03-27,,,,,rejected,2026-04-07
+C0042,Technical Support Specialist,Customer Success,Japan,LinkedIn outreach,2026-03-27,,,,,rejected,2026-04-06
+C0043,Business Development Representative,Sales,Singapore,Job board,2026-03-30,,,,,rejected,2026-04-08
+C0044,Business Development Representative,Sales,Singapore,Referral,2026-03-31,2026-04-02,,,,rejected,2026-04-15
+C0045,Solutions Engineer,Solutions Engineering,Singapore,Job board,2026-03-31,,,,,rejected,2026-04-07
+C0046,Customer Success Manager,Customer Success,India,Job board,2026-03-31,,,,,rejected,2026-04-20
+C0047,Technical Support Specialist,Customer Success,Australia,Referral,2026-04-01,,,,,rejected,2026-04-16
+C0048,Customer Success Manager,Customer Success,India,Job board,2026-04-01,,,,,rejected,2026-04-17
+C0049,Field Marketing Manager,Marketing,Singapore,LinkedIn outreach,2026-04-01,,,,,withdrew,2026-04-10
+C0050,Customer Success Manager,Customer Success,Singapore,Careers page,2026-04-03,2026-04-13,2026-05-14,2026-06-08,2026-06-17,hired,2026-06-17
+C0051,Solutions Engineer,Solutions Engineering,Japan,Job board,2026-04-07,2026-04-09,,,,rejected,2026-04-14
+C0052,Business Development Representative,Sales,Japan,Agency,2026-04-07,,,,,rejected,2026-04-13
+C0053,Field Marketing Manager,Marketing,Singapore,Referral,2026-04-08,2026-04-16,2026-04-23,2026-05-04,2026-05-08,hired,2026-05-08
+C0054,Account Executive,Sales,Singapore,Job board,2026-04-08,,,,,rejected,2026-04-15
+C0055,Business Development Representative,Sales,Japan,Referral,2026-04-08,,,,,rejected,2026-04-14
+C0056,Senior Solutions Architect,Solutions Engineering,Singapore,Job board,2026-04-09,,,,,rejected,2026-04-17
+C0057,Enterprise Account Manager,Sales,Australia,Job board,2026-04-09,2026-04-17,2026-04-28,2026-05-21,2026-06-01,hired,2026-06-01
+C0058,Account Executive,Sales,India,Job board,2026-04-09,2026-04-17,,,,rejected,2026-05-08
+C0059,Technical Support Specialist,Customer Success,Australia,Careers page,2026-04-10,,,,,rejected,2026-04-22
+C0060,Account Executive,Sales,Singapore,LinkedIn outreach,2026-04-13,2026-04-20,2026-05-08,2026-05-21,2026-05-27,hired,2026-05-27
+C0061,Business Development Representative,Sales,India,LinkedIn outreach,2026-04-13,,,,,rejected,2026-04-23
+C0062,Business Development Representative,Sales,Singapore,Careers page,2026-04-15,,,,,rejected,2026-04-21
+C0063,Field Marketing Manager,Marketing,Australia,Job board,2026-04-15,,,,,rejected,2026-04-23
+C0064,Account Executive,Sales,Australia,Referral,2026-04-15,2026-04-22,2026-05-04,,,withdrew,2026-05-18
+C0065,Demand Generation Specialist,Marketing,Australia,Job board,2026-04-15,2026-04-22,,,,rejected,2026-05-07
+C0066,Business Development Representative,Sales,Australia,Job board,2026-04-15,,,,,rejected,2026-04-20
+C0067,Solutions Engineer,Solutions Engineering,Australia,Job board,2026-04-16,,,,,rejected,2026-04-24
+C0068,Enterprise Account Manager,Sales,Singapore,LinkedIn outreach,2026-04-17,,,,,rejected,2026-04-23
+C0069,Business Development Representative,Sales,Australia,Careers page,2026-04-17,,,,,rejected,2026-04-27
+C0070,Business Development Representative,Sales,Singapore,Careers page,2026-04-17,,,,,rejected,2026-04-24
+C0071,Solutions Engineer,Solutions Engineering,Singapore,Careers page,2026-04-17,2026-04-30,,,,rejected,2026-05-06
+C0072,Customer Success Manager,Customer Success,Singapore,Agency,2026-04-20,2026-04-24,2026-04-30,2026-06-02,2026-06-05,hired,2026-06-05
+C0073,Business Development Representative,Sales,Australia,LinkedIn outreach,2026-04-20,2026-04-29,,,,withdrew,2026-05-12
+C0074,Business Development Representative,Sales,Japan,Job board,2026-04-21,2026-04-29,2026-05-11,2026-06-09,2026-06-12,hired,2026-06-12
+C0075,Technical Support Specialist,Customer Success,Australia,Job board,2026-04-22,,,,,rejected,2026-04-29
+C0076,Business Development Representative,Sales,India,LinkedIn outreach,2026-04-23,,,,,rejected,2026-04-30
+C0077,Account Executive,Sales,Japan,Job board,2026-04-23,,,,,rejected,2026-05-04
+C0078,Senior Solutions Architect,Solutions Engineering,India,Careers page,2026-04-23,2026-04-28,,,,rejected,2026-05-05
+C0079,Business Development Representative,Sales,Japan,LinkedIn outreach,2026-04-24,,,,,rejected,2026-05-01
+C0080,Business Development Representative,Sales,India,Careers page,2026-04-27,,,,,rejected,2026-05-08
+C0081,Technical Support Specialist,Customer Success,Japan,Careers page,2026-04-28,,,,,rejected,2026-05-05
+C0082,Business Development Representative,Sales,Australia,LinkedIn outreach,2026-04-28,,,,,rejected,2026-05-06
+C0083,Customer Success Manager,Customer Success,Australia,LinkedIn outreach,2026-04-28,,,,,rejected,2026-05-05
+C0084,Customer Success Manager,Customer Success,Singapore,LinkedIn outreach,2026-04-28,2026-05-13,2026-05-20,2026-06-29,2026-07-08,hired,2026-07-08
+C0085,Senior Solutions Architect,Solutions Engineering,Singapore,Referral,2026-04-28,2026-05-04,2026-05-07,2026-07-28,2026-08-05,hired,2026-08-05
+C0086,Account Executive,Sales,India,Agency,2026-04-29,2026-05-06,2026-05-07,2026-05-27,2026-06-02,hired,2026-06-02
+C0087,Solutions Engineer,Solutions Engineering,Singapore,Referral,2026-04-29,,,,,rejected,2026-05-04
+C0088,Field Marketing Manager,Marketing,Singapore,Job board,2026-04-30,,,,,rejected,2026-05-12
+C0089,Business Development Representative,Sales,Singapore,Job board,2026-04-30,,,,,rejected,2026-05-06
+C0090,Demand Generation Specialist,Marketing,Australia,Careers page,2026-05-01,,,,,rejected,2026-05-11
+C0091,Customer Success Manager,Customer Success,Japan,Careers page,2026-05-01,,,,,rejected,2026-05-11
+C0092,Senior Solutions Architect,Solutions Engineering,Singapore,LinkedIn outreach,2026-05-04,2026-05-18,,,,withdrew,2026-05-22
+C0093,Solutions Engineer,Solutions Engineering,India,Referral,2026-05-04,,,,,rejected,2026-05-08
+C0094,Demand Generation Specialist,Marketing,Australia,LinkedIn outreach,2026-05-04,,,,,rejected,2026-05-12
+C0095,Demand Generation Specialist,Marketing,India,Careers page,2026-05-04,2026-05-06,2026-05-14,2026-06-02,2026-06-04,hired,2026-06-04
+C0096,Field Marketing Manager,Marketing,Australia,LinkedIn outreach,2026-05-05,,,,,rejected,2026-05-14
+C0097,Field Marketing Manager,Marketing,Singapore,LinkedIn outreach,2026-05-05,2026-05-13,2026-05-22,,,rejected,2026-06-12
+C0098,Account Executive,Sales,Singapore,Referral,2026-05-05,2026-05-12,2026-05-15,,,rejected,2026-05-28
+C0099,Enterprise Account Manager,Sales,Japan,Job board,2026-05-06,,,,,rejected,2026-05-20
+C0100,Solutions Engineer,Solutions Engineering,Singapore,Referral,2026-05-06,,,,,rejected,2026-05-19
+C0101,Customer Success Manager,Customer Success,India,Careers page,2026-05-06,,,,,rejected,2026-05-15
+C0102,Account Executive,Sales,India,Job board,2026-05-07,2026-05-26,,,,rejected,2026-06-08
+C0103,Solutions Engineer,Solutions Engineering,India,Referral,2026-05-07,2026-05-25,,,,rejected,2026-06-02
+C0104,Account Executive,Sales,Australia,LinkedIn outreach,2026-05-08,,,,,rejected,2026-05-20
+C0105,Technical Support Specialist,Customer Success,Singapore,LinkedIn outreach,2026-05-11,2026-05-18,,,,rejected,2026-05-28
+C0106,Enterprise Account Manager,Sales,Singapore,Agency,2026-05-11,2026-05-19,2026-05-22,2026-06-04,2026-06-09,hired,2026-06-09
+C0107,Customer Success Manager,Customer Success,Singapore,Agency,2026-05-12,,,,,rejected,2026-05-21
+C0108,Enterprise Account Manager,Sales,Singapore,Job board,2026-05-13,2026-05-22,2026-06-02,,,withdrew,2026-06-19
+C0109,Field Marketing Manager,Marketing,Singapore,Referral,2026-05-13,2026-05-21,2026-06-03,,,rejected,2026-06-18
+C0110,Demand Generation Specialist,Marketing,Japan,LinkedIn outreach,2026-05-14,2026-05-27,,,,rejected,2026-06-09
+C0111,Business Development Representative,Sales,Singapore,Referral,2026-05-14,,,,,rejected,2026-05-19
+C0112,Business Development Representative,Sales,Singapore,Job board,2026-05-14,2026-05-22,,,,rejected,2026-06-02
+C0113,Account Executive,Sales,Australia,LinkedIn outreach,2026-05-15,,,,,rejected,2026-05-21
+C0114,Solutions Engineer,Solutions Engineering,Singapore,Careers page,2026-05-15,,,,,rejected,2026-05-25
+C0115,Technical Support Specialist,Customer Success,India,LinkedIn outreach,2026-05-15,2026-05-19,2026-05-26,,,rejected,2026-06-15
+C0116,Field Marketing Manager,Marketing,India,Job board,2026-05-18,2026-05-28,,,,rejected,2026-06-09
+C0117,Customer Success Manager,Customer Success,Singapore,Referral,2026-05-18,,,,,rejected,2026-05-20
+C0118,Demand Generation Specialist,Marketing,Australia,Job board,2026-05-18,2026-05-25,,,,withdrew,2026-06-09
+C0119,Account Executive,Sales,Singapore,LinkedIn outreach,2026-05-19,,,,,rejected,2026-05-25
+C0120,Business Development Representative,Sales,Japan,Job board,2026-05-19,,,,,rejected,2026-05-27
+C0121,Solutions Engineer,Solutions Engineering,Australia,Job board,2026-05-20,,,,,rejected,2026-06-03
+C0122,Solutions Engineer,Solutions Engineering,India,Agency,2026-05-21,,,,,rejected,2026-05-25
+C0123,Demand Generation Specialist,Marketing,Singapore,Job board,2026-05-21,,,,,rejected,2026-05-28
+C0124,Demand Generation Specialist,Marketing,India,Careers page,2026-05-22,,,,,rejected,2026-06-03
+C0125,Customer Success Manager,Customer Success,Australia,Careers page,2026-05-22,,,,,rejected,2026-06-02
+C0126,Business Development Representative,Sales,Australia,Careers page,2026-05-22,2026-05-28,,,,rejected,2026-06-15
+C0127,Technical Support Specialist,Customer Success,Singapore,LinkedIn outreach,2026-05-26,2026-06-15,2026-06-25,2026-07-06,2026-07-08,hired,2026-07-08
+C0128,Solutions Engineer,Solutions Engineering,Singapore,Referral,2026-05-26,2026-06-04,,,,rejected,2026-06-16
+C0129,Solutions Engineer,Solutions Engineering,Australia,Careers page,2026-05-26,2026-05-29,2026-06-09,,,rejected,2026-06-18
+C0130,Demand Generation Specialist,Marketing,Singapore,Referral,2026-05-27,2026-06-03,,,,withdrew,2026-06-09
+C0131,Business Development Representative,Sales,Japan,Agency,2026-05-28,2026-06-02,2026-06-15,,,rejected,2026-06-29
+C0132,Enterprise Account Manager,Sales,Japan,LinkedIn outreach,2026-05-28,2026-06-03,,,,rejected,2026-06-17
+C0133,Customer Success Manager,Customer Success,Singapore,Careers page,2026-05-28,,,,,rejected,2026-06-03
+C0134,Technical Support Specialist,Customer Success,Singapore,Careers page,2026-05-29,,,,,rejected,2026-06-03
+C0135,Account Executive,Sales,India,LinkedIn outreach,2026-06-01,2026-06-17,2026-07-02,2026-07-31,2026-08-07,hired,2026-08-07
+C0136,Technical Support Specialist,Customer Success,Singapore,Job board,2026-06-01,,,,,rejected,2026-06-08
+C0137,Field Marketing Manager,Marketing,Singapore,Referral,2026-06-02,2026-06-04,,,,rejected,2026-06-15
+C0138,Enterprise Account Manager,Sales,Japan,Agency,2026-06-02,2026-06-12,,,,rejected,2026-06-18
+C0139,Enterprise Account Manager,Sales,India,Careers page,2026-06-03,,,,,rejected,2026-06-09
+C0140,Solutions Engineer,Solutions Engineering,Japan,Referral,2026-06-03,,,,,rejected,2026-06-15
+C0141,Solutions Engineer,Solutions Engineering,Japan,LinkedIn outreach,2026-06-04,,,,,rejected,2026-06-12
+C0142,Solutions Engineer,Solutions Engineering,Singapore,LinkedIn outreach,2026-06-04,2026-06-15,,,,rejected,2026-06-22
+C0143,Business Development Representative,Sales,Singapore,Referral,2026-06-04,2026-06-09,2026-06-19,,,rejected,2026-07-09
+C0144,Business Development Representative,Sales,Singapore,Job board,2026-06-05,,,,,withdrew,2026-06-12
+C0145,Business Development Representative,Sales,Australia,Careers page,2026-06-05,,,,,rejected,2026-06-19
+C0146,Business Development Representative,Sales,Singapore,Job board,2026-06-09,,,,,rejected,2026-06-18
+C0147,Account Executive,Sales,Singapore,LinkedIn outreach,2026-06-10,,,,,rejected,2026-06-22
+C0148,Customer Success Manager,Customer Success,Singapore,Job board,2026-06-10,,,,,rejected,2026-06-29
+C0149,Business Development Representative,Sales,Singapore,Job board,2026-06-11,,,,,rejected,2026-06-17
+C0150,Customer Success Manager,Customer Success,India,Job board,2026-06-12,2026-06-17,,,,withdrew,2026-06-22
+C0151,Account Executive,Sales,India,Agency,2026-06-12,2026-06-16,,,,rejected,2026-06-17
+C0152,Business Development Representative,Sales,Japan,Careers page,2026-06-15,2026-06-25,,,,rejected,2026-07-06
+C0153,Field Marketing Manager,Marketing,India,Careers page,2026-06-15,,,,,rejected,2026-06-22
+C0154,Enterprise Account Manager,Sales,Singapore,Careers page,2026-06-16,2026-06-18,,,,rejected,2026-07-02
+C0155,Demand Generation Specialist,Marketing,Australia,Careers page,2026-06-16,,,,,rejected,2026-06-29
+C0156,Technical Support Specialist,Customer Success,India,Careers page,2026-06-16,,,,,rejected,2026-07-27
+C0157,Solutions Engineer,Solutions Engineering,Japan,Job board,2026-06-16,2026-06-22,,,,withdrew,2026-07-14
+C0158,Account Executive,Sales,Singapore,Job board,2026-06-17,2026-06-24,,,,rejected,2026-07-06
+C0159,Technical Support Specialist,Customer Success,Australia,Job board,2026-06-17,,,,,rejected,2026-06-19
+C0160,Field Marketing Manager,Marketing,Australia,Referral,2026-06-17,,,,,rejected,2026-06-24
+C0161,Demand Generation Specialist,Marketing,Singapore,Job board,2026-06-19,,,,,rejected,2026-06-30
+C0162,Business Development Representative,Sales,Australia,LinkedIn outreach,2026-06-19,,,,,rejected,2026-07-03
+C0163,Business Development Representative,Sales,Singapore,Agency,2026-06-22,,,,,rejected,2026-06-26
+C0164,Business Development Representative,Sales,India,Job board,2026-06-22,,,,,rejected,2026-06-29
+C0165,Account Executive,Sales,Australia,LinkedIn outreach,2026-06-22,,,,,rejected,2026-06-26
+C0166,Business Development Representative,Sales,Australia,Job board,2026-06-23,,,,,rejected,2026-07-06
+C0167,Technical Support Specialist,Customer Success,Japan,Job board,2026-06-23,,,,,rejected,2026-07-08
+C0168,Solutions Engineer,Solutions Engineering,Singapore,Referral,2026-06-24,2026-06-29,2026-07-13,2026-07-30,,declined,2026-08-04
+C0169,Field Marketing Manager,Marketing,Singapore,Job board,2026-06-24,,,,,rejected,2026-06-29
+C0170,Field Marketing Manager,Marketing,Australia,Agency,2026-06-25,2026-06-29,2026-07-06,,,rejected,2026-07-29
+C0171,Demand Generation Specialist,Marketing,Singapore,LinkedIn outreach,2026-06-25,,,,,rejected,2026-07-02
+C0172,Business Development Representative,Sales,India,Agency,2026-06-25,,,,,rejected,2026-06-30
+C0173,Enterprise Account Manager,Sales,Australia,Referral,2026-06-26,2026-07-01,2026-07-20,,,rejected,2026-08-06
+C0174,Customer Success Manager,Customer Success,Japan,Job board,2026-06-26,2026-06-30,,,,rejected,2026-07-17
+C0175,Solutions Engineer,Solutions Engineering,Australia,Job board,2026-06-26,2026-07-13,2026-07-16,2026-07-31,2026-08-20,hired,2026-08-20
+C0176,Technical Support Specialist,Customer Success,Japan,Job board,2026-06-29,,,,,rejected,2026-07-03
+C0177,Technical Support Specialist,Customer Success,Singapore,Job board,2026-06-29,,,,,rejected,2026-07-10
+C0178,Business Development Representative,Sales,Australia,Agency,2026-06-29,2026-07-03,2026-07-14,,,rejected,2026-07-22
+C0179,Customer Success Manager,Customer Success,India,Job board,2026-06-30,,,,,rejected,2026-07-06
+C0180,Demand Generation Specialist,Marketing,Japan,Careers page,2026-06-30,,,,,rejected,2026-07-06
+C0181,Business Development Representative,Sales,Singapore,LinkedIn outreach,2026-06-30,,,,,rejected,2026-07-07
+C0182,Account Executive,Sales,Japan,LinkedIn outreach,2026-07-01,2026-07-06,2026-07-24,,,rejected,2026-08-13
+C0183,Account Executive,Sales,Singapore,Job board,2026-07-01,,,,,rejected,2026-07-10
+C0184,Account Executive,Sales,Japan,LinkedIn outreach,2026-07-01,2026-07-08,,,,rejected,2026-07-14
+C0185,Field Marketing Manager,Marketing,Singapore,Referral,2026-07-02,2026-07-08,2026-07-16,2026-08-03,2026-08-13,hired,2026-08-13
+C0186,Demand Generation Specialist,Marketing,Singapore,LinkedIn outreach,2026-07-03,2026-07-13,2026-07-17,2026-08-24,2026-08-28,hired,2026-08-28
+C0187,Account Executive,Sales,Australia,Agency,2026-07-06,,,,,rejected,2026-07-09
+C0188,Account Executive,Sales,Singapore,Referral,2026-07-06,,,,,rejected,2026-07-10
+C0189,Customer Success Manager,Customer Success,Singapore,Referral,2026-07-06,2026-07-21,,,,rejected,2026-08-04
+C0190,Business Development Representative,Sales,India,LinkedIn outreach,2026-07-07,,,,,rejected,2026-07-13
+C0191,Account Executive,Sales,Australia,Job board,2026-07-07,2026-07-14,,,,withdrew,2026-07-30
+C0192,Customer Success Manager,Customer Success,India,Referral,2026-07-07,,,,,rejected,2026-07-09
+C0193,Solutions Engineer,Solutions Engineering,India,Job board,2026-07-07,2026-07-14,,,,rejected,2026-07-30
+C0194,Enterprise Account Manager,Sales,Japan,Careers page,2026-07-08,,,,,rejected,2026-07-15
+C0195,Senior Solutions Architect,Solutions Engineering,Japan,Referral,2026-07-08,,,,,rejected,2026-07-16
+C0196,Solutions Engineer,Solutions Engineering,Japan,Careers page,2026-07-08,2026-07-15,,,,rejected,2026-07-29
+C0197,Solutions Engineer,Solutions Engineering,Singapore,Careers page,2026-07-09,,,,,rejected,2026-07-16
+C0198,Demand Generation Specialist,Marketing,Singapore,Job board,2026-07-09,,,,,rejected,2026-07-15
+C0199,Business Development Representative,Sales,Japan,Careers page,2026-07-09,,,,,rejected,2026-07-16
+C0200,Account Executive,Sales,Singapore,Referral,2026-07-10,,,,,rejected,2026-07-15
+C0201,Business Development Representative,Sales,Singapore,Job board,2026-07-10,,,,,rejected,2026-07-16
+C0202,Account Executive,Sales,Singapore,Careers page,2026-07-10,,,,,rejected,2026-07-21
+C0203,Customer Success Manager,Customer Success,Japan,Referral,2026-07-10,,,,,rejected,2026-07-15
+C0204,Solutions Engineer,Solutions Engineering,India,Job board,2026-07-10,,,,,rejected,2026-07-16
+C0205,Business Development Representative,Sales,India,LinkedIn outreach,2026-07-13,,,,,rejected,2026-07-17
+C0206,Customer Success Manager,Customer Success,Singapore,Careers page,2026-07-14,2026-07-24,2026-08-06,2026-09-15,,declined,2026-09-28
+C0207,Technical Support Specialist,Customer Success,Australia,Referral,2026-07-15,2026-07-20,2026-07-31,2026-08-12,,declined,2026-08-17
+C0208,Customer Success Manager,Customer Success,India,LinkedIn outreach,2026-07-15,2026-07-20,2026-08-11,2026-11-03,2026-11-06,hired,2026-11-06
+C0209,Solutions Engineer,Solutions Engineering,Singapore,Referral,2026-07-16,,,,,withdrew,2026-07-22
+C0210,Business Development Representative,Sales,Singapore,LinkedIn outreach,2026-07-17,,,,,rejected,2026-07-22
+C0211,Technical Support Specialist,Customer Success,Singapore,LinkedIn outreach,2026-07-17,2026-07-20,2026-08-05,2026-09-01,2026-09-07,hired,2026-09-07
+C0212,Enterprise Account Manager,Sales,Singapore,Job board,2026-07-20,,,,,rejected,2026-07-23
+C0213,Solutions Engineer,Solutions Engineering,Singapore,LinkedIn outreach,2026-07-20,,,,,rejected,2026-07-29
+C0214,Customer Success Manager,Customer Success,India,Job board,2026-07-20,,,,,rejected,2026-08-03
+C0215,Account Executive,Sales,Singapore,Referral,2026-07-20,2026-07-29,,,,rejected,2026-08-06
+C0216,Solutions Engineer,Solutions Engineering,Singapore,LinkedIn outreach,2026-07-21,2026-07-29,,,,withdrew,2026-08-11
+C0217,Enterprise Account Manager,Sales,Japan,Careers page,2026-07-21,,,,,rejected,2026-07-29
+C0218,Technical Support Specialist,Customer Success,Singapore,Job board,2026-07-21,,,,,rejected,2026-07-23
+C0219,Solutions Engineer,Solutions Engineering,India,Job board,2026-07-22,,,,,rejected,2026-07-28
+C0220,Field Marketing Manager,Marketing,Australia,Job board,2026-07-22,2026-07-29,,,,rejected,2026-08-19
+C0221,Solutions Engineer,Solutions Engineering,Australia,LinkedIn outreach,2026-07-23,,,,,withdrew,2026-08-06
+C0222,Solutions Engineer,Solutions Engineering,Singapore,Referral,2026-07-24,2026-07-29,,,,rejected,2026-08-06
+C0223,Business Development Representative,Sales,Singapore,LinkedIn outreach,2026-07-24,2026-08-05,,,,rejected,2026-08-14
+C0224,Account Executive,Sales,Australia,Job board,2026-07-24,,,,,rejected,2026-07-30
+C0225,Field Marketing Manager,Marketing,India,LinkedIn outreach,2026-07-27,,,,,withdrew,2026-07-30
+C0226,Account Executive,Sales,India,Job board,2026-07-27,,,,,rejected,2026-07-31
+C0227,Senior Solutions Architect,Solutions Engineering,Japan,Job board,2026-07-29,,,,,rejected,2026-08-06
+C0228,Account Executive,Sales,Singapore,Agency,2026-07-30,2026-08-14,2026-08-19,,,rejected,2026-09-17
+C0229,Solutions Engineer,Solutions Engineering,Singapore,LinkedIn outreach,2026-07-31,,,,,rejected,2026-08-05
+C0230,Technical Support Specialist,Customer Success,India,Job board,2026-07-31,,,,,rejected,2026-08-17
+C0231,Demand Generation Specialist,Marketing,Singapore,Referral,2026-08-03,2026-08-06,2026-08-18,2026-09-02,2026-09-15,hired,2026-09-15
+C0232,Field Marketing Manager,Marketing,Australia,Referral,2026-08-03,2026-08-11,2026-08-21,2026-09-22,2026-10-09,hired,2026-10-09
+C0233,Enterprise Account Manager,Sales,India,Careers page,2026-08-03,2026-08-11,2026-08-19,,,rejected,2026-09-17
+C0234,Field Marketing Manager,Marketing,Australia,Job board,2026-08-03,,,,,rejected,2026-08-17
+C0235,Business Development Representative,Sales,India,Job board,2026-08-03,,,,,rejected,2026-08-04
+C0236,Account Executive,Sales,India,Job board,2026-08-03,,,,,rejected,2026-08-13
+C0237,Field Marketing Manager,Marketing,Singapore,Job board,2026-08-04,,,,,rejected,2026-08-20
+C0238,Business Development Representative,Sales,Australia,Agency,2026-08-04,,,,,rejected,2026-08-06
+C0239,Technical Support Specialist,Customer Success,Japan,Job board,2026-08-05,,,,,rejected,2026-08-14
+C0240,Customer Success Manager,Customer Success,Singapore,Referral,2026-08-05,2026-08-07,,,,rejected,2026-08-26
+C0241,Enterprise Account Manager,Sales,Australia,LinkedIn outreach,2026-08-06,,,,,rejected,2026-08-11
+C0242,Business Development Representative,Sales,Singapore,LinkedIn outreach,2026-08-07,,,,,rejected,2026-08-14
+C0243,Field Marketing Manager,Marketing,Australia,LinkedIn outreach,2026-08-07,2026-08-12,,,,rejected,2026-08-14
+C0244,Business Development Representative,Sales,Singapore,Careers page,2026-08-11,2026-08-20,,,,rejected,2026-09-07
+C0245,Account Executive,Sales,Japan,Job board,2026-08-12,,,,,rejected,2026-08-18
+C0246,Account Executive,Sales,Australia,Job board,2026-08-13,,,,,rejected,2026-08-21
+C0247,Customer Success Manager,Customer Success,Singapore,Careers page,2026-08-14,2026-08-25,2026-09-01,2026-09-23,2026-09-28,hired,2026-09-28
+C0248,Business Development Representative,Sales,Singapore,Job board,2026-08-17,,,,,rejected,2026-08-24
+C0249,Field Marketing Manager,Marketing,Japan,Careers page,2026-08-17,2026-08-25,,,,withdrew,2026-09-01
+C0250,Customer Success Manager,Customer Success,Japan,Careers page,2026-08-17,,,,,rejected,2026-08-19
+C0251,Enterprise Account Manager,Sales,India,Careers page,2026-08-17,2026-08-26,2026-09-03,,,rejected,2026-09-29
+C0252,Business Development Representative,Sales,Singapore,Referral,2026-08-18,2026-08-24,,,,withdrew,2026-09-03
+C0253,Enterprise Account Manager,Sales,Australia,Job board,2026-08-18,,,,,rejected,2026-09-02
+C0254,Account Executive,Sales,Singapore,LinkedIn outreach,2026-08-19,,,,,rejected,2026-08-27
+C0255,Solutions Engineer,Solutions Engineering,India,LinkedIn outreach,2026-08-21,,,,,rejected,2026-08-28
+C0256,Account Executive,Sales,Singapore,LinkedIn outreach,2026-08-21,,,,,rejected,2026-08-26
+C0257,Technical Support Specialist,Customer Success,Singapore,LinkedIn outreach,2026-08-21,2026-09-02,2026-09-04,2026-09-25,2026-10-02,hired,2026-10-02
+C0258,Solutions Engineer,Solutions Engineering,Australia,Careers page,2026-08-21,2026-08-26,2026-09-02,,,rejected,2026-10-19
+C0259,Solutions Engineer,Solutions Engineering,Japan,LinkedIn outreach,2026-08-24,2026-09-08,,,,withdrew,2026-09-18
+C0260,Solutions Engineer,Solutions Engineering,Japan,LinkedIn outreach,2026-08-24,2026-09-07,2026-09-14,2026-11-02,2026-11-05,hired,2026-11-05
+C0261,Account Executive,Sales,Australia,Careers page,2026-08-26,2026-08-31,,,,rejected,2026-09-30
+C0262,Enterprise Account Manager,Sales,Japan,Job board,2026-08-27,2026-09-01,,,,withdrew,2026-09-09
+C0263,Business Development Representative,Sales,India,Careers page,2026-08-27,2026-08-28,,,,rejected,2026-09-09
+C0264,Enterprise Account Manager,Sales,Singapore,Referral,2026-08-27,2026-09-02,,,,rejected,2026-09-09
+C0265,Technical Support Specialist,Customer Success,Singapore,LinkedIn outreach,2026-08-28,,,,,rejected,2026-09-07
+C0266,Technical Support Specialist,Customer Success,Singapore,Job board,2026-08-28,,,,,rejected,2026-09-11
+C0267,Customer Success Manager,Customer Success,India,Careers page,2026-09-02,,,,,rejected,2026-09-09
+C0268,Account Executive,Sales,India,Job board,2026-09-02,,,,,rejected,2026-09-15
+C0269,Solutions Engineer,Solutions Engineering,Singapore,LinkedIn outreach,2026-09-04,2026-09-11,,,,rejected,2026-09-21
+C0270,Technical Support Specialist,Customer Success,Australia,Job board,2026-09-04,,,,,rejected,2026-09-08
+C0271,Enterprise Account Manager,Sales,Singapore,Job board,2026-09-07,,,,,rejected,2026-09-11
+C0272,Technical Support Specialist,Customer Success,Singapore,Job board,2026-09-07,,,,,rejected,2026-09-09
+C0273,Enterprise Account Manager,Sales,Singapore,Agency,2026-09-07,,,,,rejected,2026-09-10
+C0274,Business Development Representative,Sales,Japan,Careers page,2026-09-08,,,,,rejected,2026-09-14
+C0275,Business Development Representative,Sales,Japan,LinkedIn outreach,2026-09-08,2026-09-14,2026-09-28,,,rejected,2026-10-16
+C0276,Account Executive,Sales,Australia,Referral,2026-09-09,,,,,rejected,2026-09-14
+C0277,Customer Success Manager,Customer Success,Singapore,Careers page,2026-09-09,2026-09-15,2026-09-24,,,withdrew,2026-10-06
+C0278,Business Development Representative,Sales,Japan,Job board,2026-09-11,,,,,rejected,2026-09-17
+C0279,Customer Success Manager,Customer Success,Japan,LinkedIn outreach,2026-09-11,2026-09-18,,,,rejected,2026-09-28
+C0280,Customer Success Manager,Customer Success,Japan,LinkedIn outreach,2026-09-11,2026-09-21,,,,rejected,2026-09-30
+C0281,Customer Success Manager,Customer Success,Singapore,LinkedIn outreach,2026-09-11,,,,,rejected,2026-09-22
+C0282,Account Executive,Sales,Singapore,Job board,2026-09-14,,,,,rejected,2026-09-18
+C0283,Senior Solutions Architect,Solutions Engineering,India,Referral,2026-09-14,2026-09-18,2026-10-01,2026-10-14,2026-10-20,hired,2026-10-20
+C0284,Business Development Representative,Sales,Singapore,LinkedIn outreach,2026-09-16,2026-09-24,,,,withdrew,2026-10-07
+C0285,Business Development Representative,Sales,Singapore,Careers page,2026-09-16,2026-09-23,2026-09-30,2026-10-21,2026-10-26,hired,2026-10-26
+C0286,Field Marketing Manager,Marketing,Singapore,LinkedIn outreach,2026-09-16,2026-09-30,2026-10-09,,,withdrew,2026-11-12
+C0287,Solutions Engineer,Solutions Engineering,India,Job board,2026-09-16,2026-09-29,,,,rejected,2026-10-20
+C0288,Account Executive,Sales,India,Job board,2026-09-16,2026-09-21,2026-10-02,2026-11-11,,declined,2026-11-25
+C0289,Business Development Representative,Sales,Australia,Careers page,2026-09-17,2026-10-01,2026-10-12,,,rejected,2026-10-21
+C0290,Technical Support Specialist,Customer Success,Japan,Job board,2026-09-17,2026-09-23,2026-10-01,,,rejected,2026-10-22
+C0291,Customer Success Manager,Customer Success,India,Job board,2026-09-17,,,,,rejected,2026-09-22
+C0292,Solutions Engineer,Solutions Engineering,Singapore,LinkedIn outreach,2026-09-17,,,,,rejected,2026-09-25
+C0293,Business Development Representative,Sales,India,Job board,2026-09-18,2026-09-29,2026-10-06,,,rejected,2026-11-23
+C0294,Customer Success Manager,Customer Success,Singapore,Careers page,2026-09-21,,,,,rejected,2026-09-25
+C0295,Account Executive,Sales,India,Careers page,2026-09-22,2026-09-29,,,,rejected,2026-10-13
+C0296,Senior Solutions Architect,Solutions Engineering,Singapore,Careers page,2026-09-22,,,,,rejected,2026-09-29
+C0297,Account Executive,Sales,Singapore,LinkedIn outreach,2026-09-24,2026-09-29,2026-10-12,,,rejected,2026-11-27
+C0298,Solutions Engineer,Solutions Engineering,Australia,LinkedIn outreach,2026-09-24,2026-10-01,2026-10-20,2026-11-06,2026-11-23,hired,2026-11-23
+C0299,Business Development Representative,Sales,India,Referral,2026-09-24,2026-10-02,2026-10-09,2026-11-12,2026-11-18,hired,2026-11-18
+C0300,Technical Support Specialist,Customer Success,Japan,Job board,2026-09-24,2026-10-02,2026-10-08,2026-11-09,2026-11-12,hired,2026-11-12
+C0301,Account Executive,Sales,Australia,Careers page,2026-09-25,,,,,rejected,2026-09-30
+C0302,Solutions Engineer,Solutions Engineering,Singapore,Referral,2026-09-28,2026-10-02,2026-10-08,,,rejected,2026-10-22
+C0303,Senior Solutions Architect,Solutions Engineering,Australia,LinkedIn outreach,2026-09-28,,,,,rejected,2026-10-06
+C0304,Business Development Representative,Sales,Japan,Careers page,2026-09-28,2026-10-06,,,,withdrew,2026-10-22
+C0305,Customer Success Manager,Customer Success,Singapore,Job board,2026-09-30,,,,,rejected,2026-10-08
+C0306,Solutions Engineer,Solutions Engineering,Singapore,LinkedIn outreach,2026-09-30,,,,,rejected,2026-10-05
+C0307,Account Executive,Sales,Australia,Job board,2026-09-30,,,,,rejected,2026-10-08
+C0308,Solutions Engineer,Solutions Engineering,Singapore,Careers page,2026-10-01,,,,,withdrew,2026-10-26
+C0309,Demand Generation Specialist,Marketing,Japan,Careers page,2026-10-01,2026-10-14,2026-10-30,2026-11-18,2026-11-25,hired,2026-11-25
+C0310,Field Marketing Manager,Marketing,Australia,LinkedIn outreach,2026-10-02,2026-10-06,2026-10-16,,,rejected,2026-11-12
+C0311,Technical Support Specialist,Customer Success,Singapore,Careers page,2026-10-02,2026-10-12,2026-11-09,,,active,
+C0312,Customer Success Manager,Customer Success,India,Referral,2026-10-06,,,,,rejected,2026-10-13
+C0313,Business Development Representative,Sales,Japan,Careers page,2026-10-07,,,,,rejected,2026-10-13
+C0314,Account Executive,Sales,Australia,Referral,2026-10-08,2026-10-16,,,,withdrew,2026-10-28
+C0315,Senior Solutions Architect,Solutions Engineering,Australia,Agency,2026-10-08,2026-10-13,2026-10-21,2026-11-06,,declined,2026-11-13
+C0316,Business Development Representative,Sales,Singapore,Referral,2026-10-08,,,,,rejected,2026-10-13
+C0317,Senior Solutions Architect,Solutions Engineering,Singapore,LinkedIn outreach,2026-10-08,2026-10-13,,,,withdrew,2026-10-19
+C0318,Solutions Engineer,Solutions Engineering,Australia,Referral,2026-10-08,2026-10-12,,,,rejected,2026-10-21
+C0319,Customer Success Manager,Customer Success,India,LinkedIn outreach,2026-10-09,2026-10-14,2026-10-22,,,active,
+C0320,Account Executive,Sales,Singapore,Job board,2026-10-12,,,,,rejected,2026-10-16
+C0321,Customer Success Manager,Customer Success,Australia,Agency,2026-10-12,2026-10-20,2026-10-26,,,rejected,2026-11-05
+C0322,Solutions Engineer,Solutions Engineering,India,Job board,2026-10-13,,,,,rejected,2026-10-15
+C0323,Customer Success Manager,Customer Success,Australia,Agency,2026-10-13,2026-10-15,,,,rejected,2026-10-26
+C0324,Account Executive,Sales,Australia,Referral,2026-10-13,2026-10-23,2026-10-30,,,rejected,2026-11-20
+C0325,Customer Success Manager,Customer Success,Japan,LinkedIn outreach,2026-10-14,2026-10-22,,,,rejected,2026-11-18
+C0326,Account Executive,Sales,India,Careers page,2026-10-15,2026-10-22,,,,rejected,2026-10-28
+C0327,Technical Support Specialist,Customer Success,Australia,LinkedIn outreach,2026-10-16,2026-11-09,,,,rejected,2026-11-12
+C0328,Account Executive,Sales,Australia,Careers page,2026-10-16,,,,,rejected,2026-10-28
+C0329,Customer Success Manager,Customer Success,India,Referral,2026-10-19,2026-10-26,2026-10-30,2026-11-27,,active,
+C0330,Business Development Representative,Sales,Australia,Referral,2026-10-20,,,,,rejected,2026-10-23
+C0331,Field Marketing Manager,Marketing,Singapore,LinkedIn outreach,2026-10-21,2026-10-26,2026-11-02,,,withdrew,2026-11-23
+C0332,Business Development Representative,Sales,Singapore,Job board,2026-10-21,2026-10-30,2026-11-13,,,active,
+C0333,Account Executive,Sales,Australia,Careers page,2026-10-22,2026-10-28,,,,withdrew,2026-11-17
+C0334,Customer Success Manager,Customer Success,India,Job board,2026-10-23,,,,,rejected,2026-11-02
+C0335,Solutions Engineer,Solutions Engineering,Japan,Job board,2026-10-26,,,,,withdrew,2026-11-04
+C0336,Account Executive,Sales,Japan,Job board,2026-10-26,,,,,rejected,2026-11-03
+C0337,Technical Support Specialist,Customer Success,India,LinkedIn outreach,2026-10-26,2026-11-06,,,,rejected,2026-11-23
+C0338,Business Development Representative,Sales,Singapore,Referral,2026-10-27,,,,,rejected,2026-10-30
+C0339,Senior Solutions Architect,Solutions Engineering,Japan,Job board,2026-10-27,,,,,rejected,2026-11-02
+C0340,Business Development Representative,Sales,Australia,Job board,2026-10-28,,,,,rejected,2026-11-05
+C0341,Customer Success Manager,Customer Success,Singapore,Referral,2026-10-28,2026-10-30,,,,withdrew,2026-11-13
+C0342,Account Executive,Sales,Singapore,Agency,2026-10-29,2026-11-03,,,,withdrew,2026-11-11
+C0343,Account Executive,Sales,Australia,Agency,2026-10-29,2026-11-03,,,,rejected,2026-11-09
+C0344,Demand Generation Specialist,Marketing,Singapore,Agency,2026-10-30,2026-11-05,2026-11-11,,,active,
+C0345,Business Development Representative,Sales,Singapore,Referral,2026-10-30,,,,,rejected,2026-11-09
+C0346,Account Executive,Sales,Singapore,Job board,2026-11-02,,,,,rejected,2026-11-09
+C0347,Senior Solutions Architect,Solutions Engineering,Australia,Referral,2026-11-02,,,,,rejected,2026-11-11
+C0348,Enterprise Account Manager,Sales,India,Careers page,2026-11-02,,,,,rejected,2026-11-12
+C0349,Enterprise Account Manager,Sales,Singapore,Job board,2026-11-02,2026-11-09,,,,rejected,2026-11-12
+C0350,Account Executive,Sales,Japan,Referral,2026-11-03,2026-11-10,,,,withdrew,2026-11-16
+C0351,Account Executive,Sales,Australia,Referral,2026-11-03,2026-11-17,,,,active,
+C0352,Solutions Engineer,Solutions Engineering,Singapore,Careers page,2026-11-03,2026-11-10,2026-11-13,,,active,
+C0353,Enterprise Account Manager,Sales,Japan,LinkedIn outreach,2026-11-03,2026-11-09,,,,rejected,2026-11-27
+C0354,Business Development Representative,Sales,India,Agency,2026-11-03,2026-11-09,,,,rejected,2026-11-20
+C0355,Account Executive,Sales,Australia,LinkedIn outreach,2026-11-04,,,,,rejected,2026-11-13
+C0356,Demand Generation Specialist,Marketing,Japan,Referral,2026-11-04,2026-11-09,2026-11-19,,,active,
+C0357,Business Development Representative,Sales,Australia,Job board,2026-11-04,,,,,rejected,2026-11-16
+C0358,Enterprise Account Manager,Sales,India,Careers page,2026-11-04,,,,,rejected,2026-11-11
+C0359,Business Development Representative,Sales,Singapore,LinkedIn outreach,2026-11-04,2026-11-16,,,,active,
+C0360,Solutions Engineer,Solutions Engineering,Japan,LinkedIn outreach,2026-11-05,,,,,rejected,2026-11-16
+C0361,Senior Solutions Architect,Solutions Engineering,Singapore,Referral,2026-11-05,2026-11-13,2026-11-24,2026-11-30,,active,
+C0362,Customer Success Manager,Customer Success,India,Agency,2026-11-05,,,,,withdrew,2026-11-16
+C0363,Solutions Engineer,Solutions Engineering,Singapore,LinkedIn outreach,2026-11-05,,,,,rejected,2026-11-16
+C0364,Account Executive,Sales,Singapore,LinkedIn outreach,2026-11-06,,,,,rejected,2026-11-12
+C0365,Technical Support Specialist,Customer Success,Singapore,Job board,2026-11-09,,,,,rejected,2026-11-12
+C0366,Demand Generation Specialist,Marketing,Japan,LinkedIn outreach,2026-11-09,2026-11-16,,,,active,
+C0367,Technical Support Specialist,Customer Success,Singapore,Careers page,2026-11-09,,,,,rejected,2026-11-12
+C0368,Customer Success Manager,Customer Success,Singapore,Job board,2026-11-09,,,,,rejected,2026-11-16
+C0369,Business Development Representative,Sales,Japan,LinkedIn outreach,2026-11-09,,,,,rejected,2026-11-12
+C0370,Account Executive,Sales,Singapore,Job board,2026-11-09,,,,,rejected,2026-11-23
+C0371,Technical Support Specialist,Customer Success,Singapore,Job board,2026-11-10,,,,,rejected,2026-11-13
+C0372,Business Development Representative,Sales,Singapore,LinkedIn outreach,2026-11-10,,,,,rejected,2026-11-23
+C0373,Account Executive,Sales,Singapore,LinkedIn outreach,2026-11-11,,,,,rejected,2026-11-13
+C0374,Business Development Representative,Sales,Singapore,Careers page,2026-11-12,2026-11-19,2026-11-30,,,active,
+C0375,Account Executive,Sales,India,Agency,2026-11-13,,,,,rejected,2026-11-25
+C0376,Business Development Representative,Sales,Singapore,LinkedIn outreach,2026-11-13,,,,,rejected,2026-11-20
+C0377,Business Development Representative,Sales,Singapore,Careers page,2026-11-13,2026-11-24,,,,active,
+C0378,Account Executive,Sales,Singapore,Agency,2026-11-16,2026-11-23,,,,active,
+C0379,Account Executive,Sales,Singapore,Careers page,2026-11-17,,,,,rejected,2026-11-20
+C0380,Technical Support Specialist,Customer Success,India,LinkedIn outreach,2026-11-17,2026-11-25,,,,active,
+C0381,Customer Success Manager,Customer Success,Japan,Referral,2026-11-17,,,,,rejected,2026-11-23
+C0382,Demand Generation Specialist,Marketing,Singapore,Careers page,2026-11-18,2026-11-26,,,,active,
+C0383,Demand Generation Specialist,Marketing,Singapore,Job board,2026-11-18,,,,,rejected,2026-11-23
+C0384,Solutions Engineer,Solutions Engineering,Australia,LinkedIn outreach,2026-11-18,2026-11-27,,,,active,
+C0385,Business Development Representative,Sales,Japan,LinkedIn outreach,2026-11-18,,,,,active,
+C0386,Technical Support Specialist,Customer Success,Australia,Job board,2026-11-19,,,,,rejected,2026-11-25
+C0387,Customer Success Manager,Customer Success,Singapore,Careers page,2026-11-20,,,,,rejected,2026-11-24
+C0388,Account Executive,Sales,Singapore,Job board,2026-11-20,,,,,active,
+C0389,Account Executive,Sales,Singapore,Referral,2026-11-20,2026-11-25,,,,active,
+C0390,Customer Success Manager,Customer Success,Singapore,Job board,2026-11-23,,,,,rejected,2026-11-27
+C0391,Customer Success Manager,Customer Success,India,LinkedIn outreach,2026-11-24,2026-11-27,,,,active,
+C0392,Business Development Representative,Sales,Australia,LinkedIn outreach,2026-11-25,,,,,active,
+C0393,Demand Generation Specialist,Marketing,Australia,LinkedIn outreach,2026-11-25,,,,,active,
+C0394,Enterprise Account Manager,Sales,Australia,Job board,2026-11-25,,,,,active,
+C0395,Solutions Engineer,Solutions Engineering,Singapore,Agency,2026-11-26,,,,,active,
+C0396,Field Marketing Manager,Marketing,Australia,Careers page,2026-11-26,,,,,active,
+C0397,Business Development Representative,Sales,India,Careers page,2026-11-26,,,,,active,
+C0398,Account Executive,Sales,Australia,Agency,2026-11-27,,,,,active,
+C0399,Business Development Representative,Sales,Singapore,Referral,2026-11-27,,,,,active,
+C0400,Field Marketing Manager,Marketing,Singapore,Careers page,2026-11-27,,,,,active,
