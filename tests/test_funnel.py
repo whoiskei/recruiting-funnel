@@ -241,6 +241,24 @@ class CommandLine(CsvTestCase):
         self.write(HEADER, GOOD_1)
         self.assertEqual(self.run_cli("--team", "Marketing"), (1, "", "Error: no matching candidates\n"))
 
+    def test_file_that_is_not_utf8_says_how_to_fix_it(self):
+        with open(self.path, "wb") as file:
+            file.write((HEADER + "\n" + GOOD_1.replace("Referral", "Café") + "\n").encode("latin-1"))
+        code, out, err = self.run_cli()
+        self.assertEqual((code, out), (1, ""))
+        self.assertIn("CSV UTF-8", err)
+
+    def test_folder_instead_of_a_file_exits_1(self):
+        os.mkdir(self.path)
+        code, out, err = self.run_cli()
+        self.assertEqual((code, out, err.count("\n")), (1, "", 1))
+
+    def test_report_to_a_missing_folder_exits_1(self):
+        self.write(HEADER, GOOD_1)
+        code, _, err = self.run_cli("--html", os.path.join(self.path + "-missing", "report.html"))
+        self.assertEqual((code, err.count("\n")), (1, 1))
+        self.assertIn("can't write", err)
+
 
 if __name__ == "__main__":
     unittest.main()

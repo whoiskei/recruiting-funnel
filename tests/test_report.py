@@ -124,6 +124,12 @@ class ReportTests(unittest.TestCase):
             write_report(self.summary, path, "Hiring review")
             self.assertEqual(path.read_text(encoding="utf-8"), render_report(self.summary, "Hiring review"))
 
+    def test_nine_in_ten_needs_at_least_ten_hires(self):
+        self.summary["time_to_hire"]["hires"] = 10
+        self.assertIn("Nine in ten", render_report(self.summary, "Hiring review"))
+        self.summary["time_to_hire"]["hires"] = 9
+        self.assertNotIn("Nine in ten", render_report(self.summary, "Hiring review"))
+
 
 if __name__ == "__main__":
     unittest.main()

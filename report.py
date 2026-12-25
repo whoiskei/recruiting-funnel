@@ -102,11 +102,11 @@ def funnel_section(moves):
 
 def time_section(time_to_hire, stages):
     if time_to_hire["hires"]:
-        text = (
-            f"The median hire took {count(time_to_hire['median_days'], 'day')} from application to accepted offer. "
-            f"Nine in ten took {count(time_to_hire['p90_days'], 'day')} or less. "
-            f"Based on {count(time_to_hire['hires'], 'hire')}."
-        )
+        text = f"The median hire took {count(time_to_hire['median_days'], 'day')} from application to accepted offer. "
+        # "Nine in ten" means little with fewer than ten hires.
+        if time_to_hire["hires"] >= 10:
+            text += f"Nine in ten took {count(time_to_hire['p90_days'], 'day')} or less. "
+        text += f"Based on {count(time_to_hire['hires'], 'hire')}."
     else:
         text = "No hires yet, so there is no time to hire to report."
     parts = ["<h2>Time to hire</h2>", f"<p>{escape(text)}</p>"]
@@ -159,6 +159,7 @@ def render_report(summary, title):
         source_section(summary["sources"]),
         exit_section(summary["exits"]),
     ]
+    body = "\n".join(sections)
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -170,7 +171,7 @@ def render_report(summary, title):
 <body>
 <h1>{escape(title)}</h1>
 <p class="counts">{counts}</p>
-{chr(10).join(sections)}
+{body}
 </body>
 </html>
 """

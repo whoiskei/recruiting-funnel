@@ -278,6 +278,12 @@ def main(args=None):
     except FileNotFoundError:
         print(f"Error: file not found: {options.csv_path}", file=sys.stderr)
         return 1
+    except OSError as error:
+        print(f"Error: can't read {options.csv_path}: {error.strerror}", file=sys.stderr)
+        return 1
+    except UnicodeDecodeError:
+        print("Error: the file isn't UTF-8. In Excel, save it as 'CSV UTF-8'.", file=sys.stderr)
+        return 1
     except ValueError as error:
         print(f"Error: {error}", file=sys.stderr)
         return 1
@@ -293,7 +299,11 @@ def main(args=None):
     print_summary(summary, title)
     if options.html:
         import report
-        report.write_report(summary, options.html, title)
+        try:
+            report.write_report(summary, options.html, title)
+        except OSError as error:
+            print(f"Error: can't write {options.html}: {error.strerror}", file=sys.stderr)
+            return 1
         print(f"\nReport written to {options.html}")
     return 0
 

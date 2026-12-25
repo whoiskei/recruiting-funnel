@@ -40,7 +40,7 @@ offer to hired            40        31     7        2   82%
 
 ## Your own data
 
-Use the same columns as `sample/candidates.csv`. Each stage date is the day the candidate entered that stage, and `status` is `active`, `hired`, `rejected`, `withdrew` or `declined`.
+Use the same columns as `sample/candidates.csv`. Dates are written as YYYY-MM-DD. Each stage date is the day the candidate entered that stage. For people you sourced, use the day they agreed to be considered as `applied_on`. `status` is `active`, `hired`, `rejected`, `withdrew` or `declined`.
 
 Leave names and contact details out; the tool doesn't need them. `.gitignore` skips every CSV except the sample, so real candidate data isn't committed by accident.
 
